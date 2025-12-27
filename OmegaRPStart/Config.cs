@@ -19,7 +19,7 @@ public class Config
         {
             if (lightsOff) Map.TurnOffLights(duration);
             DoorStatus(true);
-            yield return Timing.WaitForSeconds(duration*1000);
+            yield return Timing.WaitForSeconds(duration);
             DoorStatus(false);
         }
         else

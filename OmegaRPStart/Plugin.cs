@@ -12,7 +12,7 @@ public class Plugin : Plugin<Config>
     public override string Name => "StartOmegaRP";
     public override string Description => "Robe fancy che succedono all'inizio di un round RP nel server OmegaRP";
     public override string Author => "Matt the toaster (@nomorefunnytagbecauseithadslurs)";
-    public override Version Version => new  Version(1, 0, 0);
+    public override Version Version => new  Version(1, 0, 1);
     public override Version RequiredApiVersion { get; } = new  Version(LabApiProperties.CompiledVersion);
     public override LoadPriority Priority => LoadPriority.Low;
     
