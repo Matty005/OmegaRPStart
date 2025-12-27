@@ -9,11 +9,8 @@ public class EventsHandler : CustomEventsHandler
     {
         if (Plugin.Announce.Config != null)
         {
-            
-            var sub = Plugin.Announce.Config.CustomSubtitles;
-            var voice = Plugin.Announce.Config.Words;
-            LabApi.Features.Wrappers.Cassie.Message(voice, sub);
-            Timing.RunCoroutine(Plugin.Announce.Config.LockDownZone(38, true));
+            LabApi.Features.Wrappers.Cassie.Message(Plugin.Announce.Config.Words, Plugin.Announce.Config.CustomSubtitles);
+            Timing.RunCoroutine(Plugin.Announce.Config.LockDownZone(32, true));
         }
         else
             return;
